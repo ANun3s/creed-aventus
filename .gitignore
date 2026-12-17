@@ -1,0 +1,6 @@
+node_modules
+dist
+dist-ssr
+assets-src/*.blend*
+tests/output
+__pycache__
